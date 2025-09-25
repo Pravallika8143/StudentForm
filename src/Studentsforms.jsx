@@ -105,4 +105,4 @@ function StudentsForm(){
    )
 }
 
-export default StudentsForm;
+export default StudentsForm
